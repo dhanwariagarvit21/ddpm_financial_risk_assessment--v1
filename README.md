@@ -197,8 +197,6 @@ treat every number in the notebooks as illustrative, not verified.
 
 ## Roadmap
 
-In the order I'd actually do them:
-
 1. **Run the ablation that matters.** GARCH-FHS vs GARCH-t vs historical
    simulation vs DDPM *without* quantile mapping, scored by pinball loss at
    95/99 and CRPS — proper scoring rules, not just Kupiec pass/fail. If the
